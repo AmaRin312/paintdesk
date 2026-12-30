@@ -1,0 +1,26 @@
+{
+  "format": "paintdesk-catalog-v1",
+  "packages": [
+    {
+      "id": "paintdesk",
+      "name": "PaintDesk",
+      "type": "app",
+      "version": "0.6.0",
+      "description": "Windows実行ファイル版の本体",
+      "url": "https://github.com/AmaRin312/paintdesk/releases/download/v0.6.0/paintdesk_windows-0.6.0.zip",
+      "sha256": "a89cbf3906787a6cc1386fb4b27703dab51456c2643cea79a31f723712ee7f9d"
+    },
+    {
+      "id": "grid_stamp",
+      "name": "格子スタンプ",
+      "type": "plugin",
+      "version": "0.1.0",
+      "description": "クリックした場所に格子模様を描くツール",
+      "min_app_version": "0.5.0",
+      "url": "https://github.com/AmaRin312/paintdesk/releases/download/v0.6.0/grid_stamp-0.1.0.zip",
+      "sha256": "7721efcb5d06575e74b68611c3765c91f8ff162d87508b027b5588396bc4702e"
+    }
+  ],
+  "publisher": "amarin312",
+  "signature": "cNxrC641ZdUHKgvW6vSuEyryY1kmFDsyBYQDIqOujmYblXeVp8muAZx6AaN8llsL0NOp16VF60q1jPW7cl72BQ=="
+}
