@@ -5,19 +5,19 @@
       "id": "paintdesk_catalog",
       "name": "カタログ",
       "type": "app",
-      "version": "0.6.1",
-      "url": "https://github.com/AmaRin312/paintdesk/releases/download/tools-v0.6.1/paintdesk-catalog-0.6.1.zip",
-      "sha256": "ddc28e026951e6d165409604dbc36d973ccaea337a653aa7e1f9e0388ffb79c4"
+      "version": "1.0.0",
+      "url": "https://github.com/AmaRin312/paintdesk/releases/download/v1.0.0/paintdesk-catalog-1.0.0.zip",
+      "sha256": "41e41d7343d3544481b4e2a9e5cf12ec3c41a1e31f5d73c56c5724827be3838b"
     },
     {
       "id": "paintdesk_maker",
       "name": "Maker",
       "type": "app",
-      "version": "0.5.0",
-      "url": "https://github.com/AmaRin312/paintdesk/releases/download/tools-v0.6.0/paintdesk-maker-0.5.0.zip",
-      "sha256": "0f1fff2d84523515828297be33b8458492921c24c144fe0b6dc6eef798907beb"
+      "version": "1.0.0",
+      "url": "https://github.com/AmaRin312/paintdesk/releases/download/v1.0.0/paintdesk-maker-1.0.0.zip",
+      "sha256": "f75c2cba782ccf3e5583d1782eb1ae296f48b819122f9185b51b6d8be039bc42"
     }
   ],
   "publisher": "amarin312",
-  "signature": "4PwOKt8vxeA+Q1rArhjVz/AtVvPrdF9jJaVn+fZngnxuU3lD+NT/Q3vvSt+NI90ge4/VvDxVbl4zmXtmiwJiDA=="
+  "signature": "lzTgYK1D0HKv0k1zqUeKHH56C0R6jSuM33NGQOXXNmritOAE/Zcz33DLv8rLQg+mDnL+dOVZOSO4BMgfuUbYBg=="
 }

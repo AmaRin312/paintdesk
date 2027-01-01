@@ -5,10 +5,10 @@
       "id": "paintdesk",
       "name": "PaintDesk",
       "type": "app",
-      "version": "0.6.3",
+      "version": "1.0.0",
       "description": "Windows実行ファイル版の本体",
-      "url": "https://github.com/AmaRin312/paintdesk/releases/download/v0.6.3/paintdesk-windows-0.6.3.zip",
-      "sha256": "82f5be0c9fa6771f819adb6607f9b44af5d04716de43570f4f3d4741392d6cfb"
+      "url": "https://github.com/AmaRin312/paintdesk/releases/download/v1.0.0/paintdesk-windows-1.0.0.zip",
+      "sha256": "f9c1cebb99c70d405e815cd76fb8d4c717e2bf606883b83f5b82c97c2a5d50fb"
     },
     {
       "id": "grid_stamp",
@@ -22,5 +22,5 @@
     }
   ],
   "publisher": "amarin312",
-  "signature": "ukCaGRHmIBoRM4mqGHGI+GXVwkO6nQ7DsvysII4ufidIEOpbrUJl3o0O6yjfzzR2wYW2bhE3RjJoCPinlBouCQ=="
+  "signature": "3RhAz8/VqHbFuyncMEIqhFsnU1u+9foaVqojq7cJjch/PcNqCfTqluJDiQUxKUPt6lXSB2b+TE4RUMe6/vGuDw=="
 }
