@@ -1,0 +1,23 @@
+{
+  "format": "paintdesk-catalog-v1",
+  "packages": [
+    {
+      "id": "paintdesk_catalog",
+      "name": "カタログ",
+      "type": "app",
+      "version": "0.6.1",
+      "url": "https://github.com/AmaRin312/paintdesk/releases/download/tools-v0.6.1/paintdesk-catalog-0.6.1.zip",
+      "sha256": "ddc28e026951e6d165409604dbc36d973ccaea337a653aa7e1f9e0388ffb79c4"
+    },
+    {
+      "id": "paintdesk_maker",
+      "name": "Maker",
+      "type": "app",
+      "version": "0.5.0",
+      "url": "https://github.com/AmaRin312/paintdesk/releases/download/tools-v0.6.0/paintdesk-maker-0.5.0.zip",
+      "sha256": "0f1fff2d84523515828297be33b8458492921c24c144fe0b6dc6eef798907beb"
+    }
+  ],
+  "publisher": "amarin312",
+  "signature": "4PwOKt8vxeA+Q1rArhjVz/AtVvPrdF9jJaVn+fZngnxuU3lD+NT/Q3vvSt+NI90ge4/VvDxVbl4zmXtmiwJiDA=="
+}
